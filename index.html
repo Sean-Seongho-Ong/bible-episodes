@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <!-- height=device-height는 iOS에서 세로 높이로 고정되어 가로 화면이 잘릴 수 있어 쓰지 않습니다.
+         viewport-fit=cover는 노치 영역(Safe Area) 처리를 만든 뒤에 켭니다 (M1 HUD). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Bible_Quest</title>
+    <link rel="stylesheet" href="TemplateData/style.css">
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+
+    <div id="loading">
+      <div id="loading-text"></div>
+      <div id="progress"><div id="progress-full"></div></div>
+    </div>
+
+    <button id="fullscreen-button" type="button" hidden></button>
+
+    <!-- Loader의 경고와 오류. 컴퓨터에 연결하지 않은 폰에서도 보이게 화면에 띄웁니다. -->
+    <div id="banner"></div>
+
+    <!-- 스마트폰을 세로로 들었을 때만 보입니다 (style.css의 media query) -->
+    <div id="rotate-notice">
+      <div id="rotate-icon">⟳</div>
+      <div id="rotate-text"></div>
+    </div>
+
+
+    <script>
+      // 이 Page의 글. 게임 안의 글은 Unity의 Data 파일에 있고, 여기는 게임이 뜨기 전의 안내만 둡니다.
+      var PAGE_TEXT = {
+        loading: "불러오는 중",
+        rotate: "휴대폰을 가로로 돌려 주세요",
+        fullscreen: "전체 화면",
+        error: "게임을 불러오지 못했습니다. 새로고침해 주세요."
+      };
+
+      document.getElementById("loading-text").textContent = PAGE_TEXT.loading;
+      document.getElementById("rotate-text").textContent = PAGE_TEXT.rotate;
+
+      var canvas = document.getElementById("unity-canvas");
+      var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); // iPadOS
+
+      // 고해상도 화면의 폰은 화소가 너무 많아 느려지므로 상한을 둡니다. M1에서 기준 기기로 측정해 조정합니다.
+      var MAX_DEVICE_PIXEL_RATIO = 2;
+
+      var config = {
+        arguments: [],
+        dataUrl: "Build/b8fc39737ed2b688dbf942907b887827.data.unityweb",
+        frameworkUrl: "Build/9aba8b5250bc810d0cb122dafb6a64bf.framework.js.unityweb",
+        codeUrl: "Build/cd5e5eaadb3398d8ba8a5ce23b967206.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "DefaultCompany",
+        productName: "Bible_Quest",
+        productVersion: "0.1.0",
+        devicePixelRatio: Math.min(window.devicePixelRatio || 1, MAX_DEVICE_PIXEL_RATIO),
+        showBanner: showBanner,
+      };
+
+      // type: 'error'는 계속 보이고, 'warning'과 일반 안내는 몇 초 뒤 사라집니다.
+      // 배포용 Build에서는 오류만 보입니다.
+      function showBanner(message, type) {
+        if (type !== "error") {
+          console.warn(message);
+          return;
+        }
+        var banner = document.getElementById("banner");
+        var item = document.createElement("div");
+        item.className = "banner-item banner-" + (type || "info");
+        item.textContent = message;
+        banner.appendChild(item);
+        if (type !== "error") {
+          setTimeout(function () { banner.removeChild(item); }, 6000);
+        }
+      }
+
+      // 전체 화면: Fullscreen API가 있는 Browser(Android Chrome, 컴퓨터)에서만 버튼을 보입니다.
+      // iPhone Safari는 Fullscreen API를 지원하지 않습니다.
+      var fullscreenButton = document.getElementById("fullscreen-button");
+      var fullscreenSupported = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+      if (fullscreenSupported) {
+        fullscreenButton.textContent = PAGE_TEXT.fullscreen;
+        fullscreenButton.hidden = false;
+        fullscreenButton.addEventListener("click", function () {
+          var root = document.documentElement;
+          var request = root.requestFullscreen || root.webkitRequestFullscreen;
+          var result = request ? request.call(root) : null;
+          // Android Chrome은 전체 화면일 때만 가로 고정을 허용합니다.
+          if (result && result.then && screen.orientation && screen.orientation.lock) {
+            result.then(function () { return screen.orientation.lock("landscape"); }).catch(function () {});
+          }
+        });
+        // iPad Safari 15는 webkit 접두사가 붙은 이벤트를 씁니다.
+        var onFullscreenChange = function () {
+          fullscreenButton.hidden = !!(document.fullscreenElement || document.webkitFullscreenElement);
+        };
+        document.addEventListener("fullscreenchange", onFullscreenChange);
+        document.addEventListener("webkitfullscreenchange", onFullscreenChange);
+      }
+
+      var script = document.createElement("script");
+      script.src = "Build/51c6edfd0d87ad807af0dfb42e118d50.loader.js";
+      script.onload = function () {
+        createUnityInstance(canvas, config, function (progress) {
+          document.getElementById("progress-full").style.width = (100 * progress) + "%";
+        }).then(function (unityInstance) {
+          document.getElementById("loading").style.display = "none";
+        }).catch(function (message) {
+          console.error(message);
+          document.getElementById("loading-text").textContent = PAGE_TEXT.error;
+        });
+      };
+      script.onerror = function () {
+        document.getElementById("loading-text").textContent = PAGE_TEXT.error;
+      };
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>
