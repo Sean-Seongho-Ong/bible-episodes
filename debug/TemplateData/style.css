@@ -1,0 +1,141 @@
+/* Bible Episodes Web Template. 화면 기준은 가로 방향 스마트폰입니다. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1a1410;
+  color: #f5ebd6;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  /* 길게 누르기, 확대, 끌어서 새로고침 같은 Browser 동작을 막아 터치 조작과 겹치지 않게 합니다. */
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  /* iOS 15는 overscroll-behavior를 지원하지 않습니다. 화면이 고무줄처럼 끌리는지 폰에서 확인합니다. */
+  overscroll-behavior: none;
+}
+
+#banner {
+  position: fixed;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 640px;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.banner-item {
+  margin-bottom: 6px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  word-break: break-all;
+  background: rgba(26, 20, 16, 0.85);
+}
+
+.banner-error {
+  background: rgba(160, 30, 30, 0.92);
+}
+
+.banner-warning {
+  background: rgba(150, 110, 20, 0.92);
+}
+
+/* iOS Safari 15에서도 동작하도록 dvh 대신 fixed + inset을 씁니다. */
+#unity-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: #1a1410;
+  outline: none;
+}
+
+#loading {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 18px;
+}
+
+#loading-text {
+  margin-bottom: 12px;
+}
+
+#progress {
+  width: 200px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(245, 235, 214, 0.2);
+  overflow: hidden;
+}
+
+#progress-full {
+  width: 0;
+  height: 100%;
+  background: #f5ebd6;
+  transition: width 0.2s;
+}
+
+#fullscreen-button {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  padding: 8px 14px;
+  border: 1px solid rgba(245, 235, 214, 0.5);
+  border-radius: 8px;
+  background: rgba(26, 20, 16, 0.6);
+  color: #f5ebd6;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#fullscreen-button[hidden] {
+  display: none;
+}
+
+#rotate-notice {
+  display: none;
+}
+
+/* 터치 기기를 세로로 들었을 때만 안내를 보입니다. 컴퓨터 Browser에서는 보이지 않습니다. */
+@media (orientation: portrait) and (pointer: coarse) {
+  #rotate-notice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #1a1410;
+    font-size: 20px;
+    z-index: 20;
+  }
+
+  #rotate-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+  }
+}
+
+#diagnostics-icon {
+  position: fixed;
+  right: 0;
+  top: 10px;
+  z-index: 15;
+}
