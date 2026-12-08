@@ -87,10 +87,12 @@ html, body {
   transition: width 0.2s;
 }
 
+/* 오른쪽 위. 오른쪽 아래에는 게임의 동작 Button(점프·말 걸기)이 늘 있으므로 겹치지 않게 둡니다.
+   맨 오른쪽 끝은 Phone Debug의 성능 표시 단추 자리라 조금 비켜 둡니다. */
 #fullscreen-button {
   position: fixed;
-  right: 12px;
-  bottom: 12px;
+  right: 64px;
+  top: 12px;
   padding: 8px 14px;
   border: 1px solid rgba(245, 235, 214, 0.5);
   border-radius: 8px;
