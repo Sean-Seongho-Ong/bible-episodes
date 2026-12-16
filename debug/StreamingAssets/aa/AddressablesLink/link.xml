@@ -1,0 +1,243 @@
+<linker>
+  <assembly fullname="BibleEpisodes.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="BibleEpisodes.Core.Audio.AudioDirector" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Audio.FootstepAudio" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Audio.SoundLibrary" preserve="all" />
+    <type fullname="BibleEpisodes.Core.CameraRig.CameraHorizonLevel" preserve="all" />
+    <type fullname="BibleEpisodes.Core.CameraRig.ThirdPersonCameraRig" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CarryPose" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CharacterActivity" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CharacterAnimatorDriver" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CharacterDetailLod" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CharacterPose" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.HandToolAim" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.SkirtBoneDriver" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ActivateCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.AnimationClipCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.BoatSway" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.BoatSwayCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ClimaxCamera" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ClimaxDefinition" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ClimaxDirector" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.CrowdStateCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.EscortSettleCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.HandClasp" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.HandClaspCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.LightingCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.MoveCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ParticleCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.PlayerTeleportCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.RideCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.SeatedPoseCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.SoundCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.VideoCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.WingFlap" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Crowd.CrowdBlock" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Episodes.EpisodeDefinition" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Episodes.EpisodeRunner" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Episodes.ReflectionDefinition" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Input.InputModeService" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Input.PlayerInputHub" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Input.TouchLookArea" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.ApplyTarget" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.CarryItem" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.ClearTarget" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.DropZone" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.EscortBark" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.EscortGroup" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.HintTarget" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.Interactor" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.NpcInteractable" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.PlayerCarrier" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.ResourceLook" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Interaction.ResourceSource" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Player.PlayerMover" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Quests.QuestDefinition" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Text.LocalizedText" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Text.TextTableLoader" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.DialoguePanel" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.HintToast" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.HudController" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.InteractionPrompt" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.NarrationOverlay" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.ObjectivePanel" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.ReflectionScreen" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.SafeAreaFitter" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.TargetMarker" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.BackgroundWalker" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.Billboard" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.PerformanceGroup" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.QuestAnchor" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.ZoneMarker" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.ZoneSign" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.ClimaxShot" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Crowd.CrowdPlacement" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Episodes.CarryItemEntry" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Episodes.IntroDefinition" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Episodes.VerseEntry" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.ApplyStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.CarryStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.ClearStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.CutsceneStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.EscortStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Quests.TalkStep" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Climax.BoatSway/SwaySettings" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Climax.LightingTarget" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Characters.CarryGrip" preserve="nothing" serialized="true" />
+    <type fullname="BibleEpisodes.Core.Audio.SoundLibrary/Entry" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="BibleEpisodes.DavidGoliath, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="BibleEpisodes.DavidGoliath.SlingArm" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Cinemachine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Unity.Cinemachine.CinemachineBrain" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineCamera" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineDeoccluder" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineOrbitalFollow" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineRotationComposer" preserve="all" />
+    <type fullname="Unity.Cinemachine.CameraTarget" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.Cinemachine3OrbitRig/Orbit" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.Cinemachine3OrbitRig/Settings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBlendDefinition" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBrain/LensModeOverrideSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineDeoccluder/ObstacleAvoidance" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineDeoccluder/ObstacleAvoidance/FollowTargetSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineDeoccluder/QualityEvaluation" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.InputAxis" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.InputAxis/RecenteringSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.LensSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.LensSettings/PhysicalSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.LookaheadSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.PrioritySettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.ScreenComposerSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.ScreenComposerSettings/DeadZoneSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.ScreenComposerSettings/HardLimitSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.TargetTracking.TrackerSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.InputSystem, Version=1.20.1.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.InputSystem.InputActionAsset" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.InputActionReference" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.OnScreen.OnScreenStick" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.UI.InputSystemUIInputModule" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.InputAction" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputActionMap" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputBinding" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputControlScheme" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputControlScheme/DeviceRequirement" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.FloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Vector2Parameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.ColorAdjustments" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.SplitToning" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.Tonemapping" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.Vignette" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.WhiteBalance" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshPro" preserve="all" />
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animations.PositionConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.Avatar" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LineRenderer" preserve="all" />
+    <type fullname="UnityEngine.LODGroup" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.CharacterController" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
