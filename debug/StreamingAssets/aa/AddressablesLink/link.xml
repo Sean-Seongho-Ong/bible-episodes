@@ -4,6 +4,8 @@
     <type fullname="BibleEpisodes.Core.Audio.FootstepAudio" preserve="all" />
     <type fullname="BibleEpisodes.Core.Audio.SoundLibrary" preserve="all" />
     <type fullname="BibleEpisodes.Core.CameraRig.CameraHorizonLevel" preserve="all" />
+    <type fullname="BibleEpisodes.Core.CameraRig.CutsceneCameraCuts" preserve="all" />
+    <type fullname="BibleEpisodes.Core.CameraRig.DialogueFraming" preserve="all" />
     <type fullname="BibleEpisodes.Core.CameraRig.ThirdPersonCameraRig" preserve="all" />
     <type fullname="BibleEpisodes.Core.Characters.CarryPose" preserve="all" />
     <type fullname="BibleEpisodes.Core.Characters.CharacterActivity" preserve="all" />
@@ -23,6 +25,8 @@
     <type fullname="BibleEpisodes.Core.Climax.EscortSettleCue" preserve="all" />
     <type fullname="BibleEpisodes.Core.Climax.HandClasp" preserve="all" />
     <type fullname="BibleEpisodes.Core.Climax.HandClaspCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.IdleActionCue" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Climax.KneelCue" preserve="all" />
     <type fullname="BibleEpisodes.Core.Climax.LightingCue" preserve="all" />
     <type fullname="BibleEpisodes.Core.Climax.MoveCue" preserve="all" />
     <type fullname="BibleEpisodes.Core.Climax.ParticleCue" preserve="all" />
@@ -59,6 +63,7 @@
     <type fullname="BibleEpisodes.Core.UI.HintToast" preserve="all" />
     <type fullname="BibleEpisodes.Core.UI.HudController" preserve="all" />
     <type fullname="BibleEpisodes.Core.UI.InteractionPrompt" preserve="all" />
+    <type fullname="BibleEpisodes.Core.UI.KoreanWordWrap" preserve="all" />
     <type fullname="BibleEpisodes.Core.UI.NarrationOverlay" preserve="all" />
     <type fullname="BibleEpisodes.Core.UI.ObjectivePanel" preserve="all" />
     <type fullname="BibleEpisodes.Core.UI.ReflectionScreen" preserve="all" />
@@ -68,8 +73,10 @@
     <type fullname="BibleEpisodes.Core.World.Billboard" preserve="all" />
     <type fullname="BibleEpisodes.Core.World.PerformanceGroup" preserve="all" />
     <type fullname="BibleEpisodes.Core.World.QuestAnchor" preserve="all" />
+    <type fullname="BibleEpisodes.Core.World.ShadowSharpness" preserve="all" />
     <type fullname="BibleEpisodes.Core.World.ZoneMarker" preserve="all" />
     <type fullname="BibleEpisodes.Core.World.ZoneSign" preserve="all" />
+    <type fullname="BibleEpisodes.Core.Characters.CarryGrip" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Climax.ClimaxShot" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Crowd.CrowdPlacement" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Episodes.CarryItemEntry" preserve="nothing" serialized="true" />
@@ -83,10 +90,11 @@
     <type fullname="BibleEpisodes.Core.Quests.TalkStep" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Climax.BoatSway/SwaySettings" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Climax.LightingTarget" preserve="nothing" serialized="true" />
-    <type fullname="BibleEpisodes.Core.Characters.CarryGrip" preserve="nothing" serialized="true" />
     <type fullname="BibleEpisodes.Core.Audio.SoundLibrary/Entry" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="BibleEpisodes.DavidGoliath, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="BibleEpisodes.DavidGoliath.CrowdMarchCue" preserve="all" />
+    <type fullname="BibleEpisodes.DavidGoliath.GiantFallCue" preserve="all" />
     <type fullname="BibleEpisodes.DavidGoliath.SlingArm" preserve="all" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
